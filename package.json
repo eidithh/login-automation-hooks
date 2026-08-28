@@ -1,0 +1,17 @@
+{
+  "name": "login-automation-hooks",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha \"test/*.test.js\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "mocha": "^11.8.0",
+    "selenium-webdriver": "^4.48.0"
+  }
+}
